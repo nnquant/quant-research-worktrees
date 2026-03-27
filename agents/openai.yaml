@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quant Research Worktrees"
+  short_description: "Manage quant research with git worktrees"
+  default_prompt: "Use $quant-research-worktrees to organize this strategy experiment as an isolated worktree with research records."
